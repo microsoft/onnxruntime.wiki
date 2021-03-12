@@ -14,10 +14,10 @@
 ### Convergence Investigation
 
 - Remove all randomness in the program
-
 	- Set Seeds 
 	- Set Dropout Ratio to 0
 	- Set use_deterministice_compute=True
+  * Disable dataloader shuffling
 
 - Shrink the reproducible condition to the very minimal, as long as it can still repro
 
