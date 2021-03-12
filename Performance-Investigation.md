@@ -16,7 +16,5 @@
 - torch profiler
 - Linux perf
 
-### Subtopic 3
-
 ### CUDA Kernels Optimization
 
