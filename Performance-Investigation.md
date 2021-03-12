@@ -16,5 +16,3 @@
 - torch profiler
 - Linux perf
 
-### CUDA Kernels Optimization
-
