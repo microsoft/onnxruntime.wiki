@@ -6,15 +6,15 @@
 - ORTValue/Tensor
 - GraphTransformer
 - Per-op Gradient Building
-- Performance Investigation
+- [Performance Investigation](https://github.com/microsoft/onnxruntime/wiki/Performance-Investigation)
 
 ### Intermediate
 
-- ExecutionProvider
+- [ExecutionProvider](https://github.com/microsoft/onnxruntime/wiki/ExecutionProvider)
 - IOBinding/dlpack
 - PyBind
 - Gradient Graph Building
-- CUDA Programming
+- [CUDA Programming](https://github.com/microsoft/onnxruntime/wiki/CUDA-Programming)
 
 ### Advanced
 
@@ -23,7 +23,7 @@
 	- SessionState
 	- ExecutionFrame
 
-- Memory 
+- [Memory Management](https://github.com/microsoft/onnxruntime/wiki/Memory-Management)
 - Distributed Training
 
 ### Domain Experts
