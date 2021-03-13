@@ -2,7 +2,7 @@
 
 - InferenceSession/ORTModule
 - Graph/Node/NodeArg
-- Onnx/Op/Schema/Kernel
+- [Onnx/Op/Schema/Kernel](https://github.com/microsoft/onnxruntime/wiki/Op-and-Kernels)
 - ORTValue/Tensor
 - GraphTransformer
 - Per-op Gradient Building
