@@ -1,4 +1,4 @@
-Please use the learning roadmap on the [home wiki page](https://github.com/microsoft/onnxruntime/wiki) for building general understanding of ORT.
+**Please use the learning roadmap on the [home wiki page](https://github.com/microsoft/onnxruntime/wiki) for building general understanding of ORT.**
 
 # Navigation by topic
 ## [Glossary](https://github.com/microsoft/onnxruntime/wiki/Glossary)
