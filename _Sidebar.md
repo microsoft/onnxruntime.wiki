@@ -1,15 +1,15 @@
 **Please use the learning roadmap on the [home wiki page](https://github.com/microsoft/onnxruntime/wiki) for building general understanding of ORT.**
 
 # Navigation by topic
-## [Glossary](https://github.com/microsoft/onnxruntime/wiki/Glossary)
-## Development
+### [Glossary](https://github.com/microsoft/onnxruntime/wiki/Glossary)
+### Development
   * [Github Development](https://github.com/microsoft/onnxruntime/wiki/Development-in-Github)
   * [Tips & Tricks](https://github.com/microsoft/onnxruntime/wiki/Development-Tips-&-Tricks)
 
-## Dependencies
+### Dependencies
   * [ONNX](https://github.com/microsoft/onnxruntime/wiki/ONNX-Dependency)
 
-## Core Architecture
+### Core Architecture
   * [Execution Engine](https://github.com/microsoft/onnxruntime/wiki/Execution-Engine)
   * [Execution Provider](https://github.com/microsoft/onnxruntime/wiki/ExecutionProvider)
   * [Graph](https://github.com/microsoft/onnxruntime/wiki/Graph)
@@ -17,16 +17,16 @@
   * [Ops and Kernels](https://github.com/microsoft/onnxruntime/wiki/Op-and-Kernels)
   * [User Interface](https://github.com/microsoft/onnxruntime/wiki/User-Interface)
 
-## Feature Details
+### Feature Details
   * [Contrib Ops](https://github.com/microsoft/onnxruntime/wiki/Contrib-Ops)
   * [CUDA Programming](https://github.com/microsoft/onnxruntime/wiki/CUDA-Programming)
 
-## Inferencing
+### Inferencing
 
-## Training
+### Training
   * [Model Training Domain Knowledge](https://github.com/microsoft/onnxruntime/wiki/Model-Training-Domain-Knowledge)
   * [Distributed Training](https://github.com/microsoft/onnxruntime/wiki/Distributed-Training)
 
-## Troubleshooting and Debugging  
+### Troubleshooting and Debugging  
   * [Performance Investigations](https://github.com/microsoft/onnxruntime/wiki/Performance-Investigation)
   * [Testing](https://github.com/microsoft/onnxruntime/wiki/Testing)
