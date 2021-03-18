@@ -7,6 +7,10 @@
   * [Tips & Tricks](https://github.com/microsoft/onnxruntime/wiki/Development-Tips-&-Tricks)
 
 ### Common Tasks
+  * [Run a model](https://github.com/microsoft/onnxruntime/wiki/Run-a-model-with-ORT)
+  * [Write a kernel](https://github.com/microsoft/onnxruntime/wiki/Write-a-kernel)
+  * [Investigate performance shortcomings](https://github.com/microsoft/onnxruntime/wiki/Performance-Investigation)
+  * [Testing](https://github.com/microsoft/onnxruntime/wiki/Testing)
 
 ### Dependencies
   * [ONNX](https://github.com/microsoft/onnxruntime/wiki/ONNX-Dependency)
@@ -28,7 +32,3 @@
 ### Training
   * [Model Training Domain Knowledge](https://github.com/microsoft/onnxruntime/wiki/Model-Training-Domain-Knowledge)
   * [Distributed Training](https://github.com/microsoft/onnxruntime/wiki/Distributed-Training)
-
-### Troubleshooting and Debugging  
-  * [Performance Investigations](https://github.com/microsoft/onnxruntime/wiki/Performance-Investigation)
-  * [Testing](https://github.com/microsoft/onnxruntime/wiki/Testing)
