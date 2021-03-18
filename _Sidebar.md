@@ -6,6 +6,8 @@
   * [Github Development](https://github.com/microsoft/onnxruntime/wiki/Development-in-Github)
   * [Tips & Tricks](https://github.com/microsoft/onnxruntime/wiki/Development-Tips-&-Tricks)
 
+### Common Tasks
+
 ### Dependencies
   * [ONNX](https://github.com/microsoft/onnxruntime/wiki/ONNX-Dependency)
 
