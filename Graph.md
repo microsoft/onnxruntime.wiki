@@ -62,3 +62,4 @@
 
 		- Understand how broadcasting is handled when building gradient graph GradientBuilderBase::HandleBroadcasting()
 		- Action: Implement a gradient definition for an op to get hands-on experience
+        - Good reference implementation： https://github.com/tensorflow/tensorflow/blob/master/tensorflow/python/ops/array_grad.py
