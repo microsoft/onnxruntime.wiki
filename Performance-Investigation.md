@@ -33,10 +33,6 @@ ORT is using pattern matching to look for opportunities to apply graph transform
   - Look for stand-alone Softmax node in `*_optimized.onnx` graph. Examine whether it should be fused with the leading Add ops into BiasSoftmax node. 
 
 
-
-
-
-
 ### Profiling Tools
 
 - nvprof 
