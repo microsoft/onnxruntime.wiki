@@ -4,7 +4,7 @@
 - Turn on model dumping by setting `self._save_onnx = True` and `self._save_onnx_prefix = '<MODEL NAME>'` in ortmodule.py
 
 #### Hint  
-For better visualization in Netron, you can shrink the model to 1 or 2 layer. 
+For better visualization in Netron, you can shrink the model to 1 or 2 layer.    
 If you see CUDA related failure, please set environment variable by export CUDA_LAUNCH_BLOCKING=1
 
 #### Notice  
