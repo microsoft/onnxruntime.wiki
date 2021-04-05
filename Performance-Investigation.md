@@ -3,11 +3,11 @@
 - Turn on logging by setting `self._verbosity = Verbosity.INFO (or even Verbosity.VERBOSE)` in ortmodule.py
 - Turn on model dumping by setting `self._save_onnx = True` and `self._save_onnx_prefix = '<MODEL NAME>'` in ortmodule.py
 
-Hint  
+#### Hint  
 For better visualization in Netron, you can shrink the model to 1 or 2 layer. 
 If you see CUDA related failure, please set environment variable by export CUDA_LAUNCH_BLOCKING=1
 
-Notice  
+#### Notice  
 `*_inference.onnx` is onnx model directly coming out from the exporter without any graph transformation.   
 `*_inference_optimized.onnx` is onnx inference model after PreTraining graph transformation.   
 `*_training.onnx` is the training graph built on top of *_inference_optimized.onnx graph  
