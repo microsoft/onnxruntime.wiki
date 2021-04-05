@@ -12,11 +12,11 @@ Notice
 `*_inference.onnx` is onnx model directly coming out from the exporter without any graph transformation.   
 `*_inference_optimized.onnx` is onnx inference model after PreTraining graph transformation.   
 `*_training.onnx` is the training graph built on top of *_inference_optimized.onnx graph  
-`*_optimized.onnx` is the final optimized training graph, the actual graph executed by the execution engine. 
+`*_training_optimized.onnx` is the final optimized training graph, the actual graph executed by the execution engine. 
 
 ### Common Performance Problems
 - Excessive memcpy nodes  
-Search for 'memcpy' in the `*_optimized.onnx`. In the ideal case, there should zero memcpy node in the final optimized training graph. 
+Search for 'memcpy' in the `*_training_optimized.onnx`. In the ideal case, there should zero memcpy node in the final optimized training graph. 
   - If the CUDA kernel is missing for an op, you will commonly see a node sandwiched by MemcpyToHost and MemcpyFromHost nodes
   - If the producer node and consumer node expect the tensor to be in different device, a memcpy node will be inserted between the nodes  
 
@@ -29,9 +29,9 @@ This can be usually discovered by the following methods:
 ORT is using pattern matching to look for opportunities to apply graph transformations. If the graph is different from the coded pattern, the graph transformation may fail to kick in. 
   - Look for (Simplified)LayerNormalization in `*_inference_optimized.onnx` graph. The layernorm subgraph should be fused into a single node. 
   - Look for (Fast)Gelu in `*_inference_optimized.onnx` graph. The gelu subgraph should be fused into a single node. 
-  - Look for stand-alone MatMul nodes in `*_optimized.onnx` graph. Most of the MatMuls should have been fused with leading Transpose/Scale into FusedMatMul nodes, or fused with following Add into Gemm nodes. Examine the unfused MatMul nodes to see if should have been fuse with surrounding ops.
-  - Look for stand-alone Dropout node in `*_optimized.onnx` graph. Examine whether it should be fused with surrounding Add ops into BiasDropout node. 
-  - Look for stand-alone Softmax node in `*_optimized.onnx` graph. Examine whether it should be fused with the leading Add ops into BiasSoftmax node. 
+  - Look for stand-alone MatMul nodes in `*_training_optimized.onnx` graph. Most of the MatMuls should have been fused with leading Transpose/Scale into FusedMatMul nodes, or fused with following Add into Gemm nodes. Examine the unfused MatMul nodes to see if should have been fuse with surrounding ops.
+  - Look for stand-alone Dropout node in `*_training_optimized.onnx` graph. Examine whether it should be fused with surrounding Add ops into BiasDropout node. 
+  - Look for stand-alone Softmax node in `*_training_optimized.onnx` graph. Examine whether it should be fused with the leading Add ops into BiasSoftmax node. 
 
 
 ### Profiling Tools
