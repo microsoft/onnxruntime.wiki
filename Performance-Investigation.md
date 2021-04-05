@@ -2,14 +2,10 @@
 - Make sure you are using **RelWithDebInfo** build. (Debug build is significantly slower and **shouldn't** be used for benchmarking or performance investigation)
 - Turn on logging by setting `self._verbosity = Verbosity.INFO (or even Verbosity.VERBOSE)` in ortmodule.py
 - Turn on model dumping by setting `self._save_onnx = True` and `self._save_onnx_prefix = '<MODEL NAME>'` in ortmodule.py
-- In order to add nvtx markers to associate kernel with op that triggered it, build ORT with `--enable_nvtx_profile` option
-- Run profiling with data size(batch_size/seq_len) that will be used in real training in order to have meaningful evaluation of kernel perf for target sizes
-- Run profiling, identify which kernel timings scale with number of steps/ layers in order to correctly determine the bottleneck
-
-If you see CUDA related failure, please set environment variable by `export CUDA_LAUNCH_BLOCKING=1`
 
 Hint  
 For better visualization in Netron, you can shrink the model to 1 or 2 layer. 
+If you see CUDA related failure, please set environment variable by export CUDA_LAUNCH_BLOCKING=1
 
 Notice  
 `*_inference.onnx` is onnx model directly coming out from the exporter without any graph transformation.   
