@@ -16,6 +16,8 @@ If you see CUDA related failure, please set environment variable by export CUDA_
 `*_training.onnx` is the training graph built on top of *_inference_optimized.onnx graph  
 `*_training_optimized.onnx` is the final optimized training graph, the actual graph executed by the execution engine. 
 
+***
+
 ### Common Performance Problems
 - Excessive memcpy nodes  
 Search for 'memcpy' in the `*_training_optimized.onnx`. In the ideal case, there should zero memcpy node in the final optimized training graph. 
@@ -29,7 +31,12 @@ This can be usually discovered by the following methods:
 
 - Excessive Cast nodes  
 If the graph is converted under Apex-O1, autocast or DeepSpeed-fp16 mode, there might be some excessive Cast nodes left in the graph.  
-  - Look for node surrounded (sandwiched) by Casts node, see if ORT has already implemented fp16-saft kernels for them, i.e. LayerNorm, Gelu
+  - Look for node surrounded (sandwiched) by Casts node, see if ORT has already implemented fp16-saft kernels for them, i.e. LayerNorm, Gelu   
+  Common cast target types (check onnx.proto for TensorProto::DataType for complete list) :
+
+      | to | 1| 10| 6 | 7 |
+      | -----|-----|-----|-----|-----|
+      |type | float |float16|int |int64 |
 
 - Missing Graph Transformers    
 ORT is using pattern matching to look for opportunities to apply graph transformations. If the graph is different from the coded pattern, the graph transformation may fail to kick in. 
@@ -39,6 +46,8 @@ ORT is using pattern matching to look for opportunities to apply graph transform
   - Look for stand-alone Dropout node in `*_training_optimized.onnx` graph. Examine whether it should be fused with surrounding Add ops into BiasDropout node. 
   - Look for stand-alone Softmax node in `*_training_optimized.onnx` graph. Examine whether it should be fused with the leading Add ops into BiasSoftmax node. 
 
+
+***
 
 ### Profiling Tools
 
