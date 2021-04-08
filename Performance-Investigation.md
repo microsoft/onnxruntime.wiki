@@ -27,6 +27,10 @@ This can be usually discovered by the following methods:
   - Look for the logs with following pattern `CUDA Kernel not found in registries for Op type: Clip node name: Clip_150`
   - Look for a node sandwiched by MemcpyToHost and MemcpyFromHost in the `*_optimized.onnx` graph
 
+- Excessive Cast nodes  
+If the graph is converted under Apex-O1, autocast or DeepSpeed-fp16 mode, there might be some excessive Cast nodes left in the graph.  
+  - Look for node surrounded (sandwiched) by Casts node, see if ORT has already implemented fp16-saft kernels for them, i.e. LayerNorm, Gelu
+
 - Missing Graph Transformers    
 ORT is using pattern matching to look for opportunities to apply graph transformations. If the graph is different from the coded pattern, the graph transformation may fail to kick in. 
   - Look for (Simplified)LayerNormalization in `*_inference_optimized.onnx` graph. The layernorm subgraph should be fused into a single node. 
