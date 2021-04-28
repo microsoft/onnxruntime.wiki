@@ -2,7 +2,7 @@
 - Make sure you are using **RelWithDebInfo** build. (Debug build is significantly slower and **shouldn't** be used for benchmarking or performance investigation)
 - Turn on logging by setting `self._verbosity = Verbosity.INFO (or even Verbosity.VERBOSE)` in ortmodule.py
 - Turn on model dumping by setting `self._save_onnx = True` and `self._save_onnx_prefix = '<MODEL NAME>'` in ortmodule.py
-- In order to add nvtx markers to associate kernel with op that triggered it, build ORT with `--enable_nvtx_profile` option
+- In order to add nvtx markers to associate kernel with op that triggered it, build ORT with `--enable_nvtx_profile` option. This option adds a performance overhead and must not be used for comparative perf measurement
 - Run profiling with data size(batch_size/seq_len) that will be used in real training in order to have meaningful evaluation of kernel perf for target sizes
 - In profiling, identify which kernel timings scale with number of steps/ layers in order to correctly determine the bottleneck
 
