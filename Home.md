@@ -1,5 +1,7 @@
 # Learning Roadmap
 
+ORT Mindmap: http://www.xmind.net/m/a96LYM (right click and hold to drag, ctrl+scroll to zoom)
+
 ### Basic
 
 - InferenceSession/ORTModule
