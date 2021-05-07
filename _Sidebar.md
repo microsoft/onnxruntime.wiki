@@ -5,6 +5,7 @@
 ### Development
   * [Github Development](https://github.com/microsoft/onnxruntime/wiki/Development-in-Github)
   * [Tips & Tricks](https://github.com/microsoft/onnxruntime/wiki/Development-Tips-&-Tricks)
+  * [Logging](https://github.com/microsoft/onnxruntime/wiki/Logging)
 
 ### Common Tasks
   * [Run a model](https://github.com/microsoft/onnxruntime/wiki/Run-a-model-with-ORT)
