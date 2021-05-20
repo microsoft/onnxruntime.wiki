@@ -40,8 +40,8 @@ If the graph is converted under Apex-O1, autocast or DeepSpeed-fp16 mode, there 
 
 - Missing Graph Transformers    
 ORT is using pattern matching to look for opportunities to apply graph transformations. If the graph is different from the coded pattern, the graph transformation may fail to kick in. 
-  - Look for (Simplified)LayerNormalization in `*_inference_optimized.onnx` graph. The layernorm subgraph should be fused into a single node. 
-  - Look for (Fast)Gelu in `*_inference_optimized.onnx` graph. The gelu subgraph should be fused into a single node. 
+  - Look for (Simplified)LayerNormalization in `*_inference_optimized.onnx` graph. The layernorm subgraph (search for Pow node to begin with) should be fused into a single node. 
+  - Look for (Fast)Gelu in `*_inference_optimized.onnx` graph. The gelu subgraph (search for Erf node to begin with) should be fused into a single node. 
   - Look for stand-alone MatMul nodes in `*_training_optimized.onnx` graph. Most of the MatMuls should have been fused with leading Transpose/Scale into FusedMatMul nodes, or fused with following Add into Gemm nodes. Examine the unfused MatMul nodes to see if should have been fuse with surrounding ops.
   - Look for stand-alone Dropout node in `*_training_optimized.onnx` graph. Examine whether it should be fused with surrounding Add ops into BiasDropout node. 
   - Look for stand-alone Softmax node in `*_training_optimized.onnx` graph. Examine whether it should be fused with the leading Add ops into BiasSoftmax node. 
