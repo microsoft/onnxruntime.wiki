@@ -1,6 +1,16 @@
-ONNX Runtime documentation is hosted on https://www.onnxruntime.ai/docs/ using Github Pages. To update the documentation, send a PR to the gh-pages branch. Approval from an ONNX Runtime repo maintainer or admin is required for merging. 
+# Update ORT documentation
 
-Please follow the guidance below for updates to the Docs pages.
+Depending on topic/audience, there are a few places that ORT documentation should live. 
+1. Customer-facing: All ORT user facing documentation should be on https://www.onnxruntime.ai/docs, which is hosted through Github Pages ([gh-pages branch](https://github.com/microsoft/onnxruntime/tree/gh-pages). We use the [Just the Docs](https://github.com/pmarsceill/just-the-docs) Jekyll theme to generate the layout for these pages. See instructions below for how to update this. 
+
+2. Developer-facing: All documentation and resources helpful for developers of ONNX Runtime should live in this wiki.
+
+3. Other: In some cases, the most appropriate place to document something may be in the code itself, or a file residing right next to some code files. This may also be useful if the documentation needs to correspond to a specific version of ORT. In general, since Github is not the easiest place to search for documentation files, try to refrain from putting important documentation here if it can be better represented in #1 or #2 above. 
+
+---
+## onnxruntime.ai/docs
+
+To update the documentation on onnxruntime.ai/docs, send a PR to the gh-pages branch. Approval from an ONNX Runtime repo maintainer or admin is required for merging. 
 
 ### Making a Change 
 1. Make a fork from microsoft/onnxruntime.
