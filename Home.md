@@ -9,7 +9,7 @@ ORT Mindmap: http://www.xmind.net/m/a96LYM (right click and hold to drag, ctrl+s
 - [Onnx/Op/Schema/Kernel](https://github.com/microsoft/onnxruntime/wiki/Op-and-Kernels)
 - ORTValue/Tensor
 - GraphTransformer
-- Per-op Gradient Building
+- [Per-op Gradient Building](https://github.com/microsoft/onnxruntime/wiki/Per-Op-Gradient-Building)
 - [Performance Investigation](https://github.com/microsoft/onnxruntime/wiki/Performance-Investigation)
 
 ### Intermediate
