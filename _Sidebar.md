@@ -12,6 +12,7 @@
   * [Write a kernel](https://github.com/microsoft/onnxruntime/wiki/Write-a-kernel)
   * [Investigate performance shortcomings](https://github.com/microsoft/onnxruntime/wiki/Performance-Investigation)
   * [Testing](https://github.com/microsoft/onnxruntime/wiki/Testing)
+  * [Update documentation](https://github.com/microsoft/onnxruntime/wiki/Update-ONNX-Runtime-Docs)
 
 ### Dependencies
   * [ONNX](https://github.com/microsoft/onnxruntime/wiki/ONNX-Dependency)
