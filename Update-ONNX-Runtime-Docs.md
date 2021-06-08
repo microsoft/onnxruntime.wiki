@@ -35,7 +35,8 @@ nav_order: 3
 
 ### Preview Change
 1. Navigate to your fork on github.com. Click on Settings > Pages. 
-2. Select the **Source** to track the branch you created, select **/docs** as the folder. View your changes at the URL listed at "Your site is ready…"
+2. Select the **Source** to track the branch you created. In most cases using **/(root)** folder will work. Save your changes and it'll generate within a couple minutes. 
+3. You'll receive an email when the page is built and you can view your changes at the URL listed at "Your site is ready…". In some cases you may need to clear your browser cache or open an in-private tab.
 	
 ### Create a PR
 1. After validating changes, create a PR into gh-pages including a link to your hosted Github page for easier validation.
