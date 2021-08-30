@@ -11,10 +11,10 @@ For better visualization in Netron, you can shrink the model to 1 or 2 layer.
 If you see CUDA related failure, please set environment variable by export CUDA_LAUNCH_BLOCKING=1
 
 #### Notice  
-`*_inference.onnx` is onnx model directly coming out from the exporter without any graph transformation.   
-`*_inference_optimized.onnx` is onnx inference model after PreTraining graph transformation.   
-`*_training.onnx` is the training graph built on top of *_inference_optimized.onnx graph  
-`*_training_optimized.onnx` is the final optimized training graph, the actual graph executed by the execution engine. 
+`*_torch_exported_<mode>.onnx` is onnx model directly coming out from the exporter without any graph transformation.   
+`*_pre_grad_optimized_<mode>.onnx` is optimized onnx model before the gradient graph is built and before the gradient graph transformations are applied.   
+`*_optimized_<mode>.onnx` is the training graph built on top of *_pre_grad_optimized.onnx graph after building the gradient graph and applying the gradient graph transformations.  
+`*_execution_model_<mode>.onnx` is the final optimized training graph, the actual graph executed by the execution engine.
 
 ***
 
