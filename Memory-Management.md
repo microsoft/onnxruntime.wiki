@@ -10,5 +10,5 @@
 
 ### External Torch's CUDACachingAllocator
 
-- How does ORTModule uses pytorch allocator? (ortmoduel.py)
-- Advance: What's the difference between BFCArena and CUDACachingAllocator?
+- How does ORTModule uses pytorch allocator? See [_graph_execution_manager.py](https://github.com/microsoft/onnxruntime/blob/master/orttraining/orttraining/python/training/ortmodule/_graph_execution_manager.py)
+- Advanced: What's the difference between BFCArena and CUDACachingAllocator?
