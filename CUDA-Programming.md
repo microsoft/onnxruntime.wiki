@@ -1,12 +1,12 @@
 ### CUDA programming basics
 
-- Understand the hardward
+- Understand the hardware
 
 	- Architecture Generations
 
-		- P100: Pascale / sm60
+		- P100: Pascal / sm 60
 		- V100: Volta / sm 70
-		- A100: Amper/ sm 80
+		- A100: Ampere / sm 80
 
 	- CUDA Core vs. Tensor Core
 
@@ -17,20 +17,20 @@
 	- Grid
 	- Stream
 
-- Must known funnctions
+- Must-know functions
 
-	- cudaMalloc() vs. cudaFree()
-	- cudaMemcpy() vs. cudaMemcpyAsync()
-	- cudsMemset() vs. cudaMemsetAsync()
-	- cudaStreamSynchronize() vs. cudaDeviceSynchronize()
-	- cudaEventRecord() vs. cudaStreamWaitEvent()
+	- `cudaMalloc()` vs. `cudaFree()`
+	- `cudaMemcpy()` vs. `cudaMemcpyAsync()`
+	- `cudsMemset()` vs. `cudaMemsetAsync()`
+	- `cudaStreamSynchronize()` vs. `cudaDeviceSynchronize()`
+	- `cudaEventRecord()` vs. `cudaStreamWaitEvent()`
 
 ### Common tricks
 
 - Avoid memcpy 
 - Avoid unnecessary Sync
 - Preprocess data in CPU
-- when to use #pragma unroll? 
+- when to use `#pragma` unroll? 
 
 ### CUDA Kernel Examples
 
@@ -40,7 +40,7 @@
 
 ### Debugging CUDA kernels
 
-- printf() is working inside cuda code
+- `printf()` works inside CUDA code
 - Memcpy data to CPU for inspection? 
 
 ### Understanding IO bound and compute bound
