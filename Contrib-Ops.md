@@ -4,7 +4,7 @@ Contrib Ops can be used to support operators that are not officially in ONNX.
 Contrib ops may be removed or changed in a backwards incompatible way *if and only if* it has not been included in an ORT release. Once it's been in a release, it must remain for backwards compatibility. Because this incurs backwards compatibility obligations, **contrib op usage should be minimized when possible.**
 
 ## Contrib Ops vs Custom Ops
-Contrib ops and custom ops solve similar problems, and a contrib op can be considered a subgroup of custom ops. The difference is contrib ops are [part of the core ONNX Runtime codebase](https://github.com/microsoft/onnxruntime/tree/master/onnxruntime/contrib_ops), while custom ops are implemented and registered separately from the core ONNX Runtime build. See [Add Custom Op](https://www.onnxruntime.ai/docs/how-to/add-custom-op.html). 
+Contrib ops and custom ops solve similar problems, and a contrib op can be considered a subgroup of custom ops. The difference is contrib ops are [part of the core ONNX Runtime codebase](https://github.com/microsoft/onnxruntime/tree/master/onnxruntime/contrib_ops), while custom ops are implemented and registered separately from the core ONNX Runtime build. See [Add Custom Op](https://onnxruntime.ai/docs/reference/operators/add-custom-op.html). 
 
 # When to use/implement contrib ops?
 Contrib ops may be needed when an operator is new and is not yet part of the ONNX spec. It may also be needed for operator fusions or other graph optimizations for better perf.
