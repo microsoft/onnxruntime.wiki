@@ -3,7 +3,7 @@
 - Turn on model dumping and logging by passing in the `DebugOptions` to `ORTModule` constructor:
   ```py
   from torch_ort import ORTModule, DebugOptions, LogLevel
-  ort_model = ORTModule(pt_model, DebugOptions(save_onnx=True, onnx_prefix='<MODEL NAME>', log_level=LogLevel.VERBOSE)
+  ort_model = ORTModule(pt_model, DebugOptions(save_onnx=True, onnx_prefix='<MODEL NAME>', log_level=LogLevel.VERBOSE))
   ```
 - In order to add nvtx markers to associate kernel with op that triggered it, build ORT with `--enable_nvtx_profile` option. This option adds a performance overhead and must not be used for comparative perf measurement
 - Run profiling with data size(batch_size/seq_len) that will be used in real training in order to have meaningful evaluation of kernel perf for target sizes
