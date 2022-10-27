@@ -7,11 +7,6 @@
   * Branches are deleted automatically after a PR is merged.
   * Merges must be done manually once all checks have passed.
   * Enable codeflow with github -  http://codeflow/content/workflows-github-pullrequest.html
-
-# Troubleshooting
-* Unable to push your local commit to your private branch - invalid user/pwd.
-  * Don't use https git name, switch to SSH git name instead, i.e.  git@github.com:microsoft/onnxruntime.git
-  * Make sure you've already created SSH/RAS file on your local dev box (https://docs.microsoft.com/en-us/azure/devops/repos/git/use-ssh-keys-to-authenticate?view=azure-devops&tabs=current-page)
 	
 # Continuous Integration
 Each pull request requires 25 CI builds. These tests are automatically triggered for PRs from branches in onnxruntime. For forks and for non-*onnxruntime* team members, these need to be manually triggered. See below: Manually Triggering Builds
