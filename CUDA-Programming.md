@@ -21,7 +21,7 @@
 
 	- `cudaMalloc()` vs. `cudaFree()`
 	- `cudaMemcpy()` vs. `cudaMemcpyAsync()`
-	- `cudsMemset()` vs. `cudaMemsetAsync()`
+	- `cudaMemset()` vs. `cudaMemsetAsync()`
 	- `cudaStreamSynchronize()` vs. `cudaDeviceSynchronize()`
 	- `cudaEventRecord()` vs. `cudaStreamWaitEvent()`
 
