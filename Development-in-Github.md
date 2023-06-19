@@ -45,10 +45,6 @@ To trigger: type the below as a comment in the PR. There is a max of 10 pipeline
 	
 `/azp run Windows GPU TensorRT CI Pipeline, centos7_cpu, orttraining-linux-ci-pipeline, orttraining-linux-gpu-ci-pipeline, Android CI Pipeline, Linux DNNL CI Pipeline, iOS CI Pipeline, orttraining-win-ci-pipeline, orttraining-win-gpu-ci-pipeline, orttraining-mac-ci-pipeline`
 
-If the PR changes complation or linking options, please also trigger the following pipelines:
-
-`/azp run Python packaging pipeline, Zip-Nuget-Java-Nodejs Packaging Pipeline`
-
 ## Manual Triggers
 In some cases comment triggers may get stuck or not work correctly. If this happens:
 	1. Go to https://dev.azure.com/onnxruntime/onnxruntime/_build and select the pipeline to manually trigger
