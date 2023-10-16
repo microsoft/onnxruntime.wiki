@@ -1,50 +1,51 @@
-# ORT 1.14
-_Target Release: Early February 2023_
+# ORT 1.17
+_Target Release: Early December 2023_
 
-## Core Runtime
-* ONNX 1.13 / Opset 18 support  
-* Performance improvements to GRU and Slice operator for real-time audio scenarios
-* Make threadpool NUMA aware
-* Multi-stream EP refactoring
+## General
+* ONNX 1.15 support
+* Optimize inlining of graphs to better support TorchDynamo exported models
+* Add support for supplying a custom logger at the session level
 
-## Builds & Packages
-* Convert git submodules to cmake FetchContent
-* Building from source will require cmake version >=3.24 instead of >=3.18
-* Improved source code release in Github release page, including git submodules
-* XNNPACK in Android/iOS mobile packages
-* Onnxruntime-extensions packages for mobile and web
-* ORT Training Nuget packages: CPU & GPU
-	
+## Builds and packages
+* Update C/C++ libs: abseil, date, nsync, googletest, wil, mp11, cpuinfo, safeint, onnx, re2
+* Drop support for CentOS 7 and update manylinux tag from manylinux2014 to manylinux2_28
+* Official AMD build package with ROCm and MiGraphX EPs (Python + Linux only)
+* CUDA 12 official package support
+* Python 3.12 support (targeted)
+    
 ## Performance
-* Add support of quantization on machines with AMX (i.e.,Rapid Sapphire)
-* Enhanced performance of transformer models (including Stable Diffusion) on GPU, including improvement of Encoder&Decoder and generation method: beam search, greedy search and top p sampling
+* 4bit quant support on Nvidia GPU and ARM64
 
-## Execution Providers
-* [new] Azure EP (Preview) - supports AzureML hosted models using Triton
-* [new] Proxy EP (Preview) - enables custom code to be used as an EP using ORT custom op APIs
-* TensorRT 8.5
-* FasterTransformer library integration 
-* ROCm EP GA (5.4)
+Execution Providers
+* TensorRT EP
+  * Shape profile for multi thread
+  * Stream sync between CUDA EP and TensorRT EP fixes
+* QNN EP
+  * QNN 2.16 support
+  * Context binary caching and model initialization optimizations
+    * Mixed precision (8/16 bit) quantization support
+* OpenVINO EP 
+  * (TBD)
 
 ## Mobile
-* Pre/Post processing
-  * Support updating mobilenet and super resolution models including usage of custom ops for conversion to/from jpg/png
-  * [onnxruntime-extensions](https://github.com/microsoft/onnxruntime-extensions) packages for Android and iOS with required custom ops
-  * Updated samples repo to demonstrate end-to-end usage with onnxruntime-extensions package
-* XNNPACK
-  * More common operators
-  * iOS build support
-  * Support for using ORT allocator in XNNPACK kernels
-  * Support for usage in minimal build
-		
+* Extend CoreML/NNAPI op coverage to support Yolov8
+* Upgrade flatbuffers to support 4GB files
+* Whisper app using AzureEP
+* Enable fp16 on CoreML/NNAPI/XNNPACK?
+
 ## Web
-* [onnxruntime-extensions](https://github.com/microsoft/onnxruntime-extensions) included in default build with NLP ops
-* XNNPACK GEMM
-* Improved exception handling
-* Utility functions (i.e. image2tensor, tensor2image)
-	
+* Support for external data format
+* Support for io-bindings
+* Support for training
+* Webgpu optimizations
+* Fp16 support for Webgpu (targeted)
+* Webnn included in official npm package
+
 ## Training
-* On-Device Training support for CustomNLP, available in new Nuget package
-* Optimizations and bug fixes for Hugging Face models
-* Stable diffusion optimizations
-* Expose FP16 optimizer in torch-ort
+* Large Mode Training
+  * Optimizations for dynamo exported models
+  * Optimizations for recompute optimizer
+  * Integration with Falcon
+  * Packages for CUDA 12.1
+* On Device Training
+  * Enable training on web for federated learning scenarios
