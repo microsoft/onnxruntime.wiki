@@ -16,7 +16,7 @@ _Target Release: Early December 2023_
 ## Performance
 * 4bit quant support on Nvidia GPU and ARM64
 
-Execution Providers
+## Execution Providers
 * TensorRT EP
   * Shape profile for multi thread
   * Stream sync between CUDA EP and TensorRT EP fixes
