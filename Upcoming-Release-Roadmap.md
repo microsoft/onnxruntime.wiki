@@ -1,6 +1,7 @@
 # ONNX Runtime 1.19
 _Target Release: Mid August 2024_
 
+
 ## Build System & Packages
 - Stopping publishing packages for Python 3.8.
 - Discontinuing support for Xamarin. (Xamarin reached EOL on May 1, 2024)
@@ -62,3 +63,5 @@ _Target Release: Mid August 2024_
 - Enhancing support for models in tokenization with a more efficient tiktoken algorithm.
 - Supporting SOTA model for multimodal applications.
 - Enhancing Custom Op Lite API on GPU and fused kernels for DORT.
+
+_*note: all mentioned features are subject to change_
